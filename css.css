@@ -1,0 +1,97 @@
+@font-face {
+    font-family: "cascadia";
+    src: url(assets/Cascadia.ttf);
+}
+
+body{
+    background-color: #353434;
+    padding: 0 auto;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    height: 100dvh;
+    width: 100dvw;
+    
+}
+button{
+    color: #e3e3e3;
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    padding: 0px;
+    margin: 0px;
+    border: none;
+}
+
+.board{
+    margin-right: 3rem;
+    width: fit-content;
+    height: fit-content;
+    padding-bottom: 3rem;
+}
+
+font{
+    font-size: 20px;
+
+    color: white;
+    font-family: "Cascadia";
+    background-color: rgb(42, 42, 42);
+    width: 28rem;
+    height: 15rem;
+    margin: 0 0;
+
+    padding: 2rem 3rem;
+    margin-left: 3rem;
+    margin-bottom: 3rem;
+    
+    border-radius: 20px;
+}
+
+@media screen and (max-width:1166px) {
+    body{
+        background-color: #353434;
+        padding: 0 auto;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: 100dvh;
+        width: 100dvw;
+        
+    }
+    button{
+        color: #e3e3e3;
+        width: 25px;
+        height: 25px;
+        border-radius: 10px;
+        padding: 0px;
+        margin: 0px;
+        border: none;
+    }
+    
+    .board{
+        margin-right: 0;
+        width: fit-content;
+        height: fit-content;
+        padding-bottom: 3rem;
+    }
+    
+    font{
+        font-size: 14px;
+    
+        color: white;
+        font-family: "Cascadia";
+        background-color: rgb(42, 42, 42);
+        width: 19rem;
+        height: 10rem;
+        margin: 0 0;
+        padding: 0 0;
+        padding: 2rem 3rem;
+        margin-bottom: 0;
+        border-radius: 20px;
+    }
+    
+}
